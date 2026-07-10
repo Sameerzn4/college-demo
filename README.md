@@ -1,4 +1,4 @@
 # college-demo
 This is my first Git Repository.
 <br>
-Author - Sameer Khan
+Author - Sameer Khan (college)
